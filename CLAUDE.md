@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 invoiceninja-bridge: an accepted noticebox submission becomes a draft quote in Invoice Ninja (client, notes, files). A plain
-Node/TypeScript service: no framework, no sign-in, no MCP, no API (design B5, ADR 0004). Follows Marceltov/engineering-conventions;
+Node/TypeScript service: no framework, no sign-in, no MCP, no API (ADR 0004). Follows Marceltov/engineering-conventions;
 the rules here win where they differ.
 
 ## Commands
@@ -20,5 +20,5 @@ the rules here win where they differ.
 - Only `src/db/` touches kysely and better-sqlite3 (ESLint); migrations are append-only.
 - `src/config.ts` (`VARIABLES`), `.env.example` and `docs/configuration.md` list the same variables (`config.test.ts`).
 - Tests never reach the network: the test runtime's fetch throws unless a test replaces it; data in a temporary `DATA_DIR`.
-- Changes are judged against `docs/values.md`; decisions go to `docs/adr/`. The design and plan: `docs/superpowers/`.
+- Changes are judged against `docs/values.md`; decisions go to `docs/adr/`. Specs and plans are never committed.
 - Merge only when the maintainer says so; Dependabot's patch and minor bumps merge themselves once `check` is green.

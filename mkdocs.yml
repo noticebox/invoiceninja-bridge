@@ -88,3 +88,4 @@ nav:
       - "0002: Drafts only": adr/0002-drafts-only.md
       - "0003: Files zipped for Invoice Ninja": adr/0003-files-zipped-for-invoice-ninja.md
       - "0004: No sign-in, no MCP": adr/0004-no-sign-in-no-mcp.md
+      - "0005: A failed handover is retried by the bridge": adr/0005-a-failed-handover-is-retried-by-the-bridge.md
