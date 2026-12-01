@@ -5,7 +5,7 @@ export type Migration = { name: string; sql: string };
 export const MIGRATIONS: Migration[] = [
   {
     // One row per submission handed over: noticebox's id, Invoice Ninja's ids, which of its files are attached (noticebox file ids),
-    // how many were left in noticebox, and how the last try went. No field of the submission, no name, address or file name (design B3).
+    // how many were left in noticebox, and how the last try went. No field of the submission, no name, address or file name (V3).
     // client_existed: 1 when the client was found by email, so the quote notes the address given. given_up: failed for 24 hours, or the
     // submission wasn't in the handover state; no more tries.
     name: "handovers",

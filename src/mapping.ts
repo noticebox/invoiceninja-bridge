@@ -1,4 +1,4 @@
-// The mappings (design B6): one per form, in a JSON file (BRIDGE_MAPPINGS), read once at start. A mapping says in which state a
+// The mappings (ADR 0004): one per form, in a JSON file (BRIDGE_MAPPINGS), read once at start. A mapping says in which state a
 // submission of the form is handed over, which fields are the client's, how the form's countries map to ISO codes, and which fields go
 // into the quote's custom values; every other field goes into the quote's notes. A bad file stops the start, naming each problem;
 // whether the mappings fit the forms as noticebox has them is checked at start too, but only logged, since noticebox may be down then.
